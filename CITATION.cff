@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "To refer to this independent research project, please cite the public research overview."
+title: "Adaptive Continuous Assurance for Autonomous AI Systems"
+authors:
+  - family-names: "Ndiege"
+    given-names: "Paul"
+url: "https://perpsakach.github.io/research/"
+repository: "https://github.com/PerpsAkach/phd-research-public"
+preferred-citation:
+  type: website
+  authors:
+    - family-names: "Ndiege"
+      given-names: "Paul"
+  title: "Adaptive continuous assurance for autonomous AI systems"
+  year: 2026
+  date-published: "2026-12-02"
+  url: "https://perpsakach.github.io/research/"
